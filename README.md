@@ -4,7 +4,7 @@
 
 **[Скачать установщик (458 МБ)](https://github.com/stupiddeerq-design/Casualties-Unknown-RU/releases/latest/download/CU-RU-Full-Setup.exe)** · [Послушать пример (WAV)](https://github.com/stupiddeerq-design/Casualties-Unknown-RU/releases/latest/download/CU-Full-Preview.wav)
 
-В комплекте 3 418 записей общей длительностью 3 часа 11 минут. Озвучены Эксперимент, Милки, Дюна, обучение, подсказки, вступление и сюжетные сцены. Голоса синтезированы с помощью ElevenLabs и обработаны для игры. Записи воспроизводятся локально. Аккаунт ElevenLabs и ключ API для игры не нужны.
+В комплекте 3 418 записей общей длительностью 3 часа 11 минут. Озвучены Эксперимент, Милки, Дюна, обучение, подсказки, вступление и сюжетные сцены. 
 
 ## Установка
 
